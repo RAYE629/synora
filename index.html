@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b140f">
+<title>心有灵息 · SYNORA｜个性化睡眠环境系统</title>
+<meta name="description" content="在睡前听小溪的邀请，起夜时看床边的暖灯亮起。观看心有灵息 SYNORA 的实机演示，探索移动端界面、双传感器联动与项目源码。">
+<link rel="canonical" href="https://raye629.github.io/synora/">
+<meta property="og:url" content="https://raye629.github.io/synora/">
+<meta property="og:title" content="心有灵息 · SYNORA">
+<meta property="og:description" content="清醒时先问，夜里用光回应。多模态感知与智能体决策的个性化睡眠环境系统。">
+<meta property="og:image" content="https://raye629.github.io/synora/assets/moon.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="stylesheet" href="main.css">
+<link rel="preload" as="image" href="assets/moon.jpg">
+<script src="main.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M6.2 4.8c0-1.6 1.3-2.1 2.5-1.4l12 7.2c1.2.7 1.2 2.1 0 2.8l-12 7.2c-1.2.7-2.5.2-2.5-1.4z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="5.3" y="1.8" width="13.4" height="20.4" rx="3"/><path d="M10 18.8h4"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M3 4c3-1.2 6-1.2 9 1 3-2.2 6-2.2 9-1v15c-3-1.1-6-1.1-9 1-3-2.1-6-2.1-9-1zM12 5v15"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14.5 3l-5 18"/></symbol>
+<symbol id="film" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M4 14v6h6m10-6v6h-6"/></symbol>
+<symbol id="wave" viewBox="0 0 48 24"><path d="M1 12h6m4-3v6m5-10v14m5-17v20m5-15v10m5-13v16m5-12v8m5-4h6"/></symbol>
+</svg>
+<a href="#film-section" class="skip">直接观看实机演示</a>
+<header id="top">
+ <nav class="wide" aria-label="站内导航">
+  <a class="brand" href="#top" aria-label="SYNORA 首页"><img alt="" width="40" height="40" src="assets/mark.svg">SYNORA</a>
+  <button class="menu" aria-label="展开导航" aria-expanded="false" aria-controls="navlinks"><i></i><i></i></button>
+  <div id="navlinks"><a href="#film-section">实机演示</a><a href="#app">移动端原型</a><a href="#logic">联动体验</a><a class="nav-doc" href="#resources"><svg><use href="#book"/></svg>项目资料</a></div>
+ </nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="name">
+ <div class="hero-pic"><img src="assets/moon.jpg" alt="床头摆着一盏发出暖光的月牙灯，旁边是智能枕头和音箱的概念设计" fetchpriority="high"></div>
+ <div class="wide hero-body">
+  <div class="eyebrow"><span></span>个性化睡眠环境系统</div>
+  <h1 id="name">心有灵息</h1>
+  <p class="motto">清醒时先问，夜里用光回应。</p>
+  <p class="hero-text">AI 助手小溪结合你的声音、枕头压力和毫米波雷达信号，睡前陪你放松，起夜时为你点亮一盏暖灯。</p>
+  <div class="actions"><a class="btn cream" id="watch" href="#film-section"><svg><use href="#play"/></svg>观看演示 <span class="length">01:25</span></a><a class="btn outline" href="#app"><svg><use href="#phone"/></svg>查看原型</a></div>
+ </div>
+ <div class="wide hero-base"><span><svg><use href="#wave"/></svg>多模态感知与智能体决策</span><span>卧室场景概念图</span></div>
+</section>
+<section id="film-section" class="light">
+ <div class="wrap section-grid">
+  <div class="movie-copy">
+   <div class="eyebrow"><span></span>实机演示</div>
+   <h2>小溪陪你从入枕到清晨</h2>
+   <p class="intro">桌面上的压力片模拟枕头，灯带模拟床头灯。点选下方片段，看看小溪在什么时候开口，什么时候只亮灯。</p>
+   <div class="chapters" aria-label="视频章节">
+    <button data-second="0"><time>00:00</time><span>按下压力片，收到冥想邀请</span><svg><use href="#play"/></svg></button>
+    <button data-second="33"><time>00:33</time><span>说「我要睡了」，灯光熄灭</span><svg><use href="#play"/></svg></button>
+    <button data-second="41"><time>00:41</time><span>离开感应范围，暖黄灯亮起</span><svg><use href="#play"/></svg></button>
+    <button data-second="57"><time>00:57</time><span>询问昨晚睡得怎么样</span><svg><use href="#play"/></svg></button>
+   </div>
+   <p class="note">灯光和语音为现场实拍，晨间播报使用模拟睡眠数据。</p>
+  </div>
+  <div class="movie-frame"><video id="movie" preload="metadata" playsinline poster="assets/poster.jpg" width="1080" height="1920" aria-label="SYNORA 睡前陪伴、起夜灯和晨间回顾实机演示">
+
+   <track src="assets/zh.vtt" kind="captions" srclang="zh" label="中文" default>
+   <a href="synora-demo.mp4">下载演示视频</a></video>
+   <span role="status" id="loading" hidden>视频加载中</span>
+   <button id="start" aria-label="播放实机演示"><svg><use href="#play"/></svg></button>
+  </div>
+ </div>
+</section>
+<section id="app" class="app">
+ <div class="wrap section-grid">
+  <div class="app-copy">
+   <div class="eyebrow"><span></span>移动端原型</div>
+   <h2>从一句「你好小溪」开始</h2>
+   <div class="pick" role="group" aria-label="切换手机界面">
+    <button aria-pressed="true" data-screen="home">床边首页</button><button aria-pressed="false" data-screen="mood">情绪调节</button><button aria-pressed="false" data-screen="focus">工作专注</button><button aria-pressed="false" data-screen="report">睡眠报告</button><button aria-pressed="false" data-screen="compare">练习回顾</button>
+   </div>
+   <div class="screen-copy" aria-live="polite" aria-atomic="true">
+    <h3 id="quote">“你好小溪，我今天状态怎么样？”</h3>
+    <p id="detail">首页集中显示灯带、枕头压力和雷达信号。点按说话或唤醒小溪，就能从查看设备切换到一次状态记录。</p>
+    <p id="scope" class="note">这张截图展示设备未同步时的首页。没有读数的项目以横线显示。</p>
+   </div>
+  </div>
+  <figure class="device">
+   <button id="zoom" aria-label="放大查看当前手机界面"><img src="assets/home.png" id="screen" alt="床边首页与小溪语音入口"><span><svg><use href="#expand"/></svg>放大</span></button>
+   <figcaption>图片来自移动端app真实界面。</figcaption>
+  </figure>
+ </div>
+</section>
+<section id="logic" class="light">
+ <div class="wrap section-grid">
+  <div class="logic-copy">
+   <div class="eyebrow"><span></span>双传感器联动体验</div>
+   <h2>翻个身，灯会亮吗？</h2>
+   <p class="intro">试着先让枕头失压，再将雷达切换为无人。恢复两个信号，就能模拟回枕。</p>
+   <div class="switches">
+    <button role="switch" aria-checked="true" aria-label="枕头受压" id="pad">枕头压力<span>有压力</span><i></i></button>
+    <button role="switch" aria-checked="true" aria-label="雷达检测到人" id="radar">毫米波雷达<span>有人</span><i></i></button>
+   </div>
+   <div class="simfoot"><span>网页模拟，仅在本页生效</span><button id="reset">重新体验</button></div>
+  </div>
+  <div class="simulation" id="simulation">
+   <img src="assets/night.jpg" alt="夜间床头灯效果示意">
+   <div class="result" role="status" aria-atomic="true"><h3 id="light-title">夜灯熄灭</h3><p id="reason">已经入枕，两个信号都显示有人。小溪保持安静。</p></div>
+  </div>
+ </div>
+ <div class="wrap more">
+  <details><summary>实际设备怎样避免误触？</summary><p>用户已入枕并开启自动联动后，压力片需要持续失压至少 200 毫秒，雷达也要在最近的有效数据中明确报告无人。两个条件都满足，控制器才向灯带发出亮灯指令，再核对灯光状态。缺少心率读数或设备断线都不能当作无人。</p><p>回枕后，压力稳定恢复且雷达连续确认有人，灯才熄灭。网页把信号视为稳定有效，省略了传感器采样和灯具响应的等待时间。</p></details>
+  <details><summary>小溪如何尊重我的选择？</summary><p>睡前邀请可以拒绝。音乐或正念练习等你同意后再开始，说「我要睡了」即可结束陪伴。面部感知需要用户主动选择，原型会将确认提交的视频交给云端服务分析。信号不完整时，页面会提示缺失，并以本人自述为准。</p></details>
+  <details><summary>睡眠报告和脑电趋势可以说明什么？</summary><p>真实雷达记录可以查看心率、呼吸和体动趋势。离枕只代表枕头压力发生了变化。展示中的整夜分期、练习前后对比和专注度回放使用示例数据，帮助理解产品流程。专注度反映相对基线的信号变化，不能用于医学诊断或判断干预疗效。</p></details>
+ </div>
+</section>
+<section id="resources">
+ <div class="wrap resources">
+  <div><div class="eyebrow"><span></span>项目资料</div><h2>深入了解 SYNORA</h2>
+  <p>项目说明介绍原型的设计与使用方法。核心代码包附中文指南，覆盖床边控制、语音交互、脑电分析和夜间报告，可离线验证核心逻辑。</p></div>
+  <div class="files">
+   <a href="synora-project.pdf" target="_blank" rel="noopener"><svg><use href="#book"/></svg><span>项目说明<small>PDF · 中文</small></span><b>在线阅读</b></a>
+   <a href="synora-source.zip" download><svg><use href="#code"/></svg><span>核心代码与测试<small>ZIP · 193 项离线测试</small></span><b>下载代码</b></a>
+   <a href="synora-demo.mp4" download><svg><use href="#film"/></svg><span>实机演示视频<small>MP4 · 1080p · 17.95 MB</small></span><b>下载视频</b></a>
+  </div>
+ </div>
+ <footer class="wide"><a class="brand" href="#top" aria-label="返回首页"><img src="assets/mark.svg" width="34" height="34" alt="">SYNORA</a><span>心有灵息 · AI 产品创新实践</span><a href="#top">返回顶部</a></footer>
+</section>
+</main>
+<dialog id="large" aria-label="手机原型界面大图"><button id="close" aria-label="关闭大图">×</button><img id="full" alt="移动端原型界面"><p>图片来自移动端app真实界面。</p></dialog>
+</body>
+</html>
